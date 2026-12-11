@@ -1,6 +1,6 @@
 cask "cappy" do
-  version "0.1.27"
-  sha256 "449d3f4f976f0fc322ed536083cd9e9ee04c761900e1bd1f04154b20fa5ce6ba"
+  version "0.1.28"
+  sha256 "7013e4ed61c0ff5087bab05d742e2f4a6b4f41d0ff05717b2e27dc71ba252889"
 
   url "https://github.com/joetam/cappy/releases/download/v#{version}/Cappy-#{version}-macos-arm64.dmg"
   name "Cappy"
